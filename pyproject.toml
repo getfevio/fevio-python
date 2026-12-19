@@ -16,7 +16,7 @@ test = ["pytest"]
 
 [project.urls]
 Documentation = "https://docs.fevio.co.uk"
-Source = "https://github.com/fevio/fevio-python"
+Source = "https://github.com/getfevio/fevio-python"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/fevio"]
