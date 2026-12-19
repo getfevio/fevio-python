@@ -1,0 +1,365 @@
+{
+ "co": {
+  "base_url": "https://www.fevio.co/api/v1",
+  "operations": {
+   "get_beneficial_owners": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/beneficial-owners",
+    "query": [
+     "country"
+    ]
+   },
+   "get_changes": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/changes",
+    "query": [
+     "days",
+     "country"
+    ]
+   },
+   "get_companies_batch": {
+    "auth": true,
+    "body": [
+     "numbers",
+     "country"
+    ],
+    "method": "POST",
+    "path": "/companies/batch",
+    "query": []
+   },
+   "get_company": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}",
+    "query": [
+     "country"
+    ]
+   },
+   "get_contacts": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/contacts",
+    "query": [
+     "country"
+    ]
+   },
+   "get_countries": {
+    "auth": false,
+    "body": [],
+    "method": "GET",
+    "path": "/countries",
+    "query": []
+   },
+   "get_credits": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/credits",
+    "query": []
+   },
+   "get_filings": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/filings",
+    "query": [
+     "country"
+    ]
+   },
+   "get_financials": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/financials",
+    "query": [
+     "years",
+     "country"
+    ]
+   },
+   "get_location": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/location",
+    "query": [
+     "country"
+    ]
+   },
+   "get_officers": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/officers",
+    "query": [
+     "country"
+    ]
+   },
+   "get_owners": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/owners",
+    "query": [
+     "country"
+    ]
+   },
+   "get_score": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/score",
+    "query": [
+     "country"
+    ]
+   },
+   "get_screening": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/screening",
+    "query": [
+     "country"
+    ]
+   },
+   "resolve_company": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/resolve",
+    "query": [
+     "q",
+     "number",
+     "domain",
+     "postcode",
+     "town",
+     "limit",
+     "country"
+    ]
+   },
+   "search_companies": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/search",
+    "query": [
+     "q",
+     "status",
+     "page",
+     "per_page",
+     "country"
+    ]
+   }
+  }
+ },
+ "ro": {
+  "base_url": "https://www.fevio.ro/api/v1",
+  "operations": {
+   "get_activities": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{cui}/activities",
+    "query": []
+   },
+   "get_administrators": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{cui}/administrators",
+    "query": []
+   },
+   "get_anaf": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{cui}/anaf",
+    "query": []
+   },
+   "get_companies_batch": {
+    "auth": true,
+    "body": [
+     "cuis"
+    ],
+    "method": "POST",
+    "path": "/companies/batch",
+    "query": []
+   },
+   "get_company": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{cui}",
+    "query": []
+   },
+   "get_credits": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/credits",
+    "query": []
+   },
+   "get_efactura": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{cui}/efactura",
+    "query": []
+   },
+   "get_financials": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{cui}/financials",
+    "query": [
+     "years"
+    ]
+   },
+   "get_monitor_oficial": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{cui}/monitor-oficial",
+    "query": [
+     "limit"
+    ]
+   },
+   "resolve_company": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/resolve",
+    "query": [
+     "q",
+     "cui",
+     "domain",
+     "town",
+     "limit"
+    ]
+   },
+   "search_companies": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/search",
+    "query": [
+     "q",
+     "judet",
+     "status",
+     "page",
+     "per_page"
+    ]
+   }
+  }
+ },
+ "uk": {
+  "base_url": "https://www.fevio.co.uk/api/v1",
+  "operations": {
+   "get_beneficial_owners": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/beneficial-owners",
+    "query": []
+   },
+   "get_companies_batch": {
+    "auth": true,
+    "body": [
+     "numbers"
+    ],
+    "method": "POST",
+    "path": "/companies/batch",
+    "query": []
+   },
+   "get_company": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}",
+    "query": []
+   },
+   "get_credits": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/credits",
+    "query": []
+   },
+   "get_filings": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/filings",
+    "query": []
+   },
+   "get_financials": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/financials",
+    "query": [
+     "years"
+    ]
+   },
+   "get_officers": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/officers",
+    "query": []
+   },
+   "get_owners": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/owners",
+    "query": []
+   },
+   "get_score": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/score",
+    "query": []
+   },
+   "get_screening": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/{number}/screening",
+    "query": []
+   },
+   "resolve_company": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/resolve",
+    "query": [
+     "q",
+     "number",
+     "domain",
+     "postcode",
+     "town",
+     "limit"
+    ]
+   },
+   "search_companies": {
+    "auth": true,
+    "body": [],
+    "method": "GET",
+    "path": "/companies/search",
+    "query": [
+     "q",
+     "status",
+     "page",
+     "per_page"
+    ]
+   }
+  }
+ }
+}

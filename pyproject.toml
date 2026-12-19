@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fevio"
+version = "0.1.0"
+description = "Python client for the Fevio company data API (UK, Romania, Europe)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+dependencies = ["httpx>=0.24"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Documentation = "https://docs.fevio.co.uk"
+Source = "https://github.com/fevio/fevio-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fevio"]
